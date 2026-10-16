@@ -1,0 +1,5 @@
+# Local environment and OS files, never part of the work
+.venv/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
